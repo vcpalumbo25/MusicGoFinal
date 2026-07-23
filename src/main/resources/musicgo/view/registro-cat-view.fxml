@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.collections.FXCollections?>
+<?import java.lang.String?>
+
+<HBox prefHeight="540.0" prefWidth="960.0" styleClass="root" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="musicgo.control.RegistroCatController">
+
+    <VBox alignment="BOTTOM_LEFT" styleClass="panel-izquierdo" HBox.hgrow="ALWAYS">
+        <Label prefHeight="143.0" prefWidth="422.0" styleClass="titulo-principal" text="MusicGO" />
+        <Label prefHeight="52.0" prefWidth="420.0" styleClass="subtitulo-principal" text="Añade nuevos audios al&#10;catálogo global" wrapText="true" />
+    </VBox>
+
+
+    <VBox alignment="CENTER" prefWidth="450.0" styleClass="contenedor-derecho">
+        <VBox spacing="10.0" styleClass="panel-login" style="-fx-padding: 25 35 20 35;">
+
+            <Label styleClass="titulo-login" text="NUEVO AUDIO" style="-fx-padding: 0 0 5 0;"/>
+
+
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED" styleClass="scroll-transparente" style="-fx-background-color: transparent; -fx-background: transparent;" VBox.vgrow="ALWAYS">
+
+
+                <VBox spacing="10.0" style="-fx-padding: 0 10 0 0;">
+
+                    <HBox spacing="15.0">
+                        <VBox spacing="2" HBox.hgrow="ALWAYS">
+                            <Label styleClass="etiqueta-campo" text="Tipo de Audio" />
+                            <ComboBox fx:id="cbTipoAudio" styleClass="campo-texto" maxWidth="Infinity">
+                                <items>
+                                    <FXCollections fx:factory="observableArrayList">
+                                        <String fx:value="Canción" />
+                                        <String fx:value="Podcast" />
+                                    </FXCollections>
+                                </items>
+                            </ComboBox>
+                        </VBox>
+                        <VBox spacing="2" HBox.hgrow="ALWAYS">
+                            <Label styleClass="etiqueta-campo" text="ID Único" />
+                            <TextField fx:id="txtId" promptText="Ej: C001" styleClass="campo-texto" />
+                        </VBox>
+                    </HBox>
+
+                    <HBox spacing="15.0">
+                        <VBox spacing="2" HBox.hgrow="ALWAYS">
+                            <Label styleClass="etiqueta-campo" text="Título" />
+                            <TextField fx:id="txtTitulo" promptText="Nombre del audio" styleClass="campo-texto" />
+                        </VBox>
+                        <VBox spacing="2" HBox.hgrow="NEVER" prefWidth="100.0">
+                            <Label styleClass="etiqueta-campo" text="Duración (s)" />
+                            <TextField fx:id="txtDuracion" promptText="Segundos" styleClass="campo-texto" />
+                        </VBox>
+                    </HBox>
+
+                    <!--  CAMPOS CANCIÓN  -->
+                    <VBox fx:id="vboxCancion" spacing="10.0">
+                        <HBox spacing="15.0">
+                            <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                <Label styleClass="etiqueta-campo" text="Artista" />
+                                <TextField fx:id="txtArtista" promptText="Nombre del artista" styleClass="campo-texto" />
+                            </VBox>
+                            <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                <Label styleClass="etiqueta-campo" text="Género" />
+                                <TextField fx:id="txtGenero" promptText="Ej: Rock" styleClass="campo-texto" />
+                            </VBox>
+                        </HBox>
+                        <VBox spacing="2">
+                            <Label styleClass="etiqueta-campo" text="Álbum" />
+                            <TextField fx:id="txtAlbum" promptText="Nombre del álbum" styleClass="campo-texto" />
+                        </VBox>
+                    </VBox>
+
+                    <!--CAMPOS PODCAST-->
+                    <VBox fx:id="vboxPodcast" spacing="10.0" visible="false" managed="false">
+                        <HBox spacing="15.0">
+                            <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                <Label styleClass="etiqueta-campo" text="Anfitrión" />
+                                <TextField fx:id="txtAnfitrion" promptText="Nombre" styleClass="campo-texto" />
+                            </VBox>
+                            <VBox spacing="2" HBox.hgrow="NEVER" prefWidth="100.0">
+                                <Label styleClass="etiqueta-campo" text="Episodio" />
+                                <TextField fx:id="txtEpisodio" promptText="Nro" styleClass="campo-texto" />
+                            </VBox>
+                        </HBox>
+                        <VBox spacing="2">
+                            <Label styleClass="etiqueta-campo" text="Temática" />
+                            <TextField fx:id="txtTematica" promptText="Ej: Tecnología" styleClass="campo-texto" />
+                        </VBox>
+                        <VBox spacing="2">
+                            <Label styleClass="etiqueta-campo" text="Descripción" />
+                            <TextField fx:id="txtDescripcion" promptText="Breve resumen" styleClass="campo-texto" />
+                        </VBox>
+                    </VBox>
+
+
+                    <Label fx:id="lblError" styleClass="error-texto" visible="false" managed="false"
+                           wrapText="true" minHeight="-Infinity" maxWidth="Infinity" alignment="CENTER" textAlignment="CENTER"/>
+
+                </VBox>
+            </ScrollPane>
+
+            <!-- Botones (Fijos abajo) -->
+            <VBox spacing="10" style="-fx-padding: 10 0 0 0;">
+                <Button maxWidth="Infinity" onAction="#onGuardarClick" styleClass="btn-verde" text="Guardar en Catálogo" />
+                <Button maxWidth="Infinity" onAction="#onVolverClick" styleClass="btn-transparente" text="Cancelar" />
+            </VBox>
+
+        </VBox>
+    </VBox>
+</HBox>

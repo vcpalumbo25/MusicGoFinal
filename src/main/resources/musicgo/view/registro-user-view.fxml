@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox prefHeight="540.0" prefWidth="960.0" styleClass="root" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="musicgo.control.RegistroUserController">
+
+
+    <VBox alignment="BOTTOM_LEFT" styleClass="panel-izquierdo" HBox.hgrow="ALWAYS">
+        <Label prefHeight="143.0" prefWidth="422.0" styleClass="titulo-principal" text="MusicGO" />
+        <Label prefHeight="52.0" prefWidth="420.0" styleClass="subtitulo-principal" text="Tus podcast y canciones&#10;favoritas en un solo lugar" wrapText="true" />
+    </VBox>
+
+
+    <VBox alignment="CENTER" prefWidth="430.0" styleClass="contenedor-derecho">
+
+        <!-- 1. Reducimos el padding interno del panel y el spacing principal -->
+        <VBox spacing="10.0" styleClass="panel-login" style="-fx-padding: 25 35 20 35;">
+
+            <Label styleClass="titulo-login" text="CREAR CUENTA" style="-fx-padding: 0 0 5 0;"/>
+
+            <!-- Campo Usuario -->
+            <VBox spacing="2">
+                <Label styleClass="etiqueta-campo" text="Usuario" />
+                <TextField fx:id="txtUsuario" promptText="usuario123" styleClass="campo-texto" />
+                <Label fx:id="lblErrorUsuario" styleClass="error-texto" visible="false" managed="false" />
+            </VBox>
+
+            <!-- Campo Nombre -->
+            <VBox spacing="2">
+                <Label styleClass="etiqueta-campo" text="Nombre (Alias)" />
+                <TextField fx:id="txtAlias" promptText="Tu nombre" styleClass="campo-texto" />
+            </VBox>
+
+            <!-- Campo Correo -->
+            <VBox spacing="2">
+                <Label styleClass="etiqueta-campo" text="Correo Electrónico" />
+                <TextField fx:id="txtCorreo" promptText="ejemplo@dominio.com" styleClass="campo-texto" />
+                <Label fx:id="lblErrorCorreo" styleClass="error-texto" visible="false" managed="false" />
+            </VBox>
+
+            <!-- 2. TRUCO DE DISEÑO: Contraseñas en la misma fila (HBox) para ahorrar muchísimo espacio -->
+            <HBox spacing="15.0">
+                <VBox spacing="2" HBox.hgrow="ALWAYS">
+                    <Label styleClass="etiqueta-campo" text="Contraseña" />
+                    <PasswordField fx:id="txtPassword" promptText="Mín. 6" styleClass="campo-texto, campo-password" />
+                    <Label fx:id="lblErrorPassword" styleClass="error-texto" visible="false" managed="false" />
+                </VBox>
+
+                <VBox spacing="2" HBox.hgrow="ALWAYS">
+                    <Label styleClass="etiqueta-campo" text="Confirmar" />
+                    <PasswordField fx:id="txtConfirmar" promptText="Repetir" styleClass="campo-texto, campo-password" />
+                    <Label fx:id="lblErrorConfirmar" styleClass="error-texto" visible="false" managed="false" />
+                </VBox>
+            </HBox>
+
+            <!-- Botones -->
+            <VBox spacing="10" style="-fx-padding: 5 0 0 0;">
+                <Button maxWidth="Infinity" onAction="#onGuardarClick" styleClass="btn-verde" text="Registrarme" />
+                <Button maxWidth="Infinity" onAction="#onVolverClick" styleClass="btn-transparente" text="Volver" />
+            </VBox>
+
+        </VBox>
+    </VBox>
+</HBox>

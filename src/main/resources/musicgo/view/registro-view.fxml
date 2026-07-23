@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane prefHeight="540.0" prefWidth="960.0" styleClass="root" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="musicgo.control.RegistroController">
+
+    <VBox alignment="CENTER" maxWidth="700.0" spacing="25.0">
+
+
+        <VBox alignment="CENTER" spacing="5.0">
+            <Label styleClass="icono-nota-bienvenida" text="♪" />
+            <Label styleClass="titulo-bienvenida" text="MusicGO" />
+        </VBox>
+
+
+        <HBox alignment="CENTER" spacing="30.0">
+            <Button fx:id="btnRegistrarUsuarios" onAction="#onRegistrarUsuariosClick" prefHeight="130.0" prefWidth="220.0" styleClass="btn-tarjeta-registro" text="Registrar&#10;Usuarios" textAlignment="CENTER" />
+
+            <Button fx:id="btnRegistrarCatalogo" onAction="#onRegistrarCatalogoClick" prefHeight="130.0" prefWidth="220.0" styleClass="btn-tarjeta-registro" text="Registrar&#10;Catalogo" textAlignment="CENTER" />
+        </HBox>
+
+
+        <HBox alignment="CENTER" spacing="25.0" styleClass="contenedor-botones-bienvenida">
+            <Button onAction="#onCerrarClick" styleClass="btn-bienvenida, btn-cerrar" text="CERRAR" />
+            <Button fx:id="btnContinuar" onAction="#onContinuarClick" styleClass="btn-bienvenida" text="CONTINUAR" />
+        </HBox>
+
+    </VBox>
+</StackPane>

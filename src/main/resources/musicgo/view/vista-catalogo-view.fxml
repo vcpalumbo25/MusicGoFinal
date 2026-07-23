@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane styleClass="fondo-catalogo" stylesheets="@style.css" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="musicgo.control.VistaCatalogoController">
+
+    <VBox AnchorPane.topAnchor="30.0" AnchorPane.leftAnchor="40.0" AnchorPane.rightAnchor="40.0" AnchorPane.bottomAnchor="30.0" spacing="20">
+
+        <!-- Fila Superior: Botón Volver + Barra de búsqueda -->
+        <HBox alignment="CENTER_LEFT" spacing="15">
+            <Button text="&lt; Volver" styleClass="btn-transparente" onAction="#volverAlRegistroGeneral"/>
+            <HBox alignment="CENTER_LEFT" styleClass="contenedor-busqueda" HBox.hgrow="ALWAYS">
+                <Label text="♪" styleClass="icono-busqueda"/>
+                <TextField fx:id="txtBuscador" promptText="Busca en el catálogo general" styleClass="campo-busqueda" HBox.hgrow="ALWAYS"/>
+            </HBox>
+        </HBox>
+
+        <Label text="Explora todo el catálogo disponible" styleClass="texto-instruccion"/>
+
+        <!-- Contenedor de Tarjetas -->
+        <ScrollPane fitToWidth="true" styleClass="scroll-transparente" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED" VBox.vgrow="ALWAYS">
+            <FlowPane fx:id="contenedorAudios" hgap="20" vgap="20">
+                <!-- Las tarjetas se inyectan aquí -->
+            </FlowPane>
+        </ScrollPane>
+    </VBox>
+
+    <!-- Botón Flotante "+" -->
+    <Button text="+" styleClass="btn-flotante-mas" onAction="#irARegistroCatalogo"
+            AnchorPane.bottomAnchor="40.0" AnchorPane.rightAnchor="40.0"/>
+
+</AnchorPane>
