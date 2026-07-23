@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane prefHeight="540.0" prefWidth="960.0" styleClass="root" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="musicgo.control.BienvenidaController">
+
+    <VBox alignment="CENTER" maxWidth="600.0" spacing="25.0">
+
+        <Label styleClass="icono-nota-bienvenida" text="♪" />
+
+        <VBox alignment="CENTER" spacing="10.0">
+            <Label styleClass="titulo-bienvenida" text="MusicGO" />
+            <Label styleClass="subtitulo-bienvenida" text="Tus podcast y canciones&#10;favoritas en un solo lugar" textAlignment="CENTER" wrapText="true" />
+        </VBox>
+
+        <HBox alignment="CENTER" spacing="25.0" styleClass="contenedor-botones-bienvenida">
+            <Button onAction="#onCerrarClick" styleClass="btn-bienvenida, btn-cerrar" text="CERRAR" />
+            <Button onAction="#onContinuarClick" styleClass="btn-bienvenida" text="CONTINUAR" />
+        </HBox>
+
+    </VBox>
+
+    <Label text="© 2026 Victoria Palumbo     Victoria Liendo        Eliavalentina Gonzalez"
+           StackPane.alignment="BOTTOM_CENTER"
+           style="-fx-text-fill: #888888; -fx-font-size: 13px; -fx-padding: 0 0 20 0;" />
+
+</StackPane>

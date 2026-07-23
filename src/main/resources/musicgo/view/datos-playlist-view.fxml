@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane styleClass="fondo-principal" stylesheets="@style.css" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="musicgo.control.DatosPlaylistController">
+
+    <!-- Contenedor general con márgenes -->
+    <VBox AnchorPane.topAnchor="20.0" AnchorPane.leftAnchor="40.0" AnchorPane.rightAnchor="40.0" AnchorPane.bottomAnchor="20.0" spacing="15">
+
+        <!-- Header -->
+        <Label text="♪ MusicGO" styleClass="header-logo"/>
+
+        <!-- Sección de Nombre -->
+        <VBox spacing="5">
+            <Label text="Nombre Playlist" styleClass="titulo-seccion"/>
+            <TextField fx:id="txtNombrePlaylist" promptText="Escribe su nombre" styleClass="campo-transparente"/>
+            <Label fx:id="lblError" text="El nombre ya existe" styleClass="mensaje-error" visible="false" managed="false"/>
+        </VBox>
+
+        <Label text="Guardado en tu Playlist" styleClass="titulo-seccion" style="-fx-padding: 10 0 0 0;"/>
+
+        <!-- Zona Inferior: ScrollPane + Botones Laterales -->
+        <HBox VBox.vgrow="ALWAYS" spacing="20">
+
+            <!-- Contenedor scrolleable de tarjetas -->
+            <ScrollPane fitToWidth="true" styleClass="scroll-transparente" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED" HBox.hgrow="ALWAYS">
+                <FlowPane fx:id="contenedorAudios" hgap="15" vgap="15">
+                    <!-- Aquí se inyectan las tarjetas de audio dinámicamente -->
+                </FlowPane>
+            </ScrollPane>
+
+
+            <VBox alignment="BOTTOM_RIGHT" spacing="20" minWidth="150">
+                <Button text="+" styleClass="boton-mas" onAction="#irACatalogo"/>
+                <Button text="GUARDAR" styleClass="btn-bienvenida" onAction="#guardarYVolver"/>
+            </VBox>
+
+        </HBox>
+    </VBox>
+</AnchorPane>

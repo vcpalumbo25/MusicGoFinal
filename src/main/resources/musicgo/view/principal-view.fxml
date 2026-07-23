@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane styleClass="fondo-principal" stylesheets="@style.css" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="musicgo.control.PrincipalController">
+
+
+    <top>
+        <HBox alignment="CENTER_LEFT" style="-fx-padding: 20 40 10 40;">
+            <Label text="♪ MusicGO" styleClass="titulo-principal"/>
+
+            <!-- Este Region vacío absorbe todo el espacio disponible en el medio -->
+            <Region HBox.hgrow="ALWAYS" />
+
+            <Button text="SALIR" styleClass="btn-salir" onAction="#onSalirClick"/>
+        </HBox>
+    </top>
+
+
+    <center>
+
+        <ScrollPane fitToWidth="true" styleClass="scroll-transparente" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED">
+            <VBox spacing="20" style="-fx-padding: 20 40 40 40;">
+
+
+                <VBox spacing="5">
+                    <Label fx:id="lblSaludo" text="Hola, (alias)" styleClass="texto-hola"/>
+                    <Label fx:id="lblStats" text="Has escuchado 0 segundos de música!" styleClass="texto-stats"/>
+                </VBox>
+
+
+                <Label text="Tus Playlist" styleClass="titulo-seccion" style="-fx-padding: 20 0 10 0;"/>
+
+
+                <FlowPane fx:id="contenedorPlaylists" hgap="20" vgap="20">
+                    <!-- Aquí se inyectan las tarjetas y el botón "+" -->
+                </FlowPane>
+
+            </VBox>
+        </ScrollPane>
+    </center>
+</BorderPane>
