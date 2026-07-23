@@ -1,0 +1,229 @@
+{
+    "catalogoAudios": [
+        {
+            "tipo": "Cancion",
+            "artista": "The Weeknd",
+            "album": "After Hours",
+            "genero": "Synthwave / Pop",
+            "titulo": "Blinding Lights",
+            "duracion": 200,
+            "id": "CAN-001"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Queen",
+            "album": "A Night at the Opera",
+            "genero": "Rock Clásico",
+            "titulo": "Bohemian Rhapsody",
+            "duracion": 355,
+            "id": "CAN-002"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Karol G",
+            "album": "KG0516",
+            "genero": "Reggaetón / Urbano",
+            "titulo": "Bichota",
+            "duracion": 178,
+            "id": "CAN-003"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Miles Davis",
+            "album": "Kind of Blue",
+            "genero": "Jazz",
+            "titulo": "Blue in Green",
+            "duracion": 337,
+            "id": "CAN-004"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "deadmau5",
+            "album": "For Lack of a Better Name",
+            "genero": "Electrónica / Progressive House",
+            "titulo": "Strobe",
+            "duracion": 637,
+            "id": "CAN-005"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Rauw Alejandro",
+            "album": "VICE VERSA",
+            "genero": "Pop Urbano / Synth-pop",
+            "titulo": "Todo De Ti",
+            "duracion": 199,
+            "id": "CAN-006"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Bad Bunny",
+            "album": "Un Verano Sin Ti",
+            "genero": "Reggaetón",
+            "titulo": "Tití Me Preguntó",
+            "duracion": 243,
+            "id": "CAN-007"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Bad Bunny & Bomba Estéreo",
+            "album": "Un Verano Sin Ti",
+            "genero": "Reggaetón / Alternativo",
+            "titulo": "Ojitos Lindos",
+            "duracion": 258,
+            "id": "CAN-008"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Shakira, Bizarrap",
+            "album": "Sencillo",
+            "genero": "Pop / Electrónica",
+            "titulo": "Bzrp Music Sessions, Vol. 53",
+            "duracion": 217,
+            "id": "CAN-009"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Shakira",
+            "album": "Oral Fixation, Vol. 2",
+            "genero": "Pop Latino",
+            "titulo": "Hips Don't Lie",
+            "duracion": 218,
+            "id": "CAN-010"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Karol G",
+            "album": "MAÑANA SERÁ BONITO",
+            "genero": "Reggaetón / Pop",
+            "titulo": "PROVENZA",
+            "duracion": 210,
+            "id": "CAN-011"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Karol G & Shakira",
+            "album": "MAÑANA SERÁ BONITO",
+            "genero": "Reggaetón",
+            "titulo": "TQG",
+            "duracion": 197,
+            "id": "CAN-012"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Marc Anthony",
+            "album": "3.0",
+            "genero": "Salsa",
+            "titulo": "Vivir Mi Vida",
+            "duracion": 252,
+            "id": "CAN-013"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Héctor Lavoe",
+            "album": "Comedia",
+            "genero": "Salsa",
+            "titulo": "El Cantante",
+            "duracion": 347,
+            "id": "CAN-014"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Ariana Grande",
+            "album": "thank u, next",
+            "genero": "Pop / R&B",
+            "titulo": "7 rings",
+            "duracion": 178,
+            "id": "CAN-015"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Ariana Grande",
+            "album": "eternal sunshine",
+            "genero": "Pop",
+            "titulo": "we can't be friends (wait for your love)",
+            "duracion": 228,
+            "id": "CAN-016"
+        },
+        {
+            "descripcion": "Un desglose detallado sobre el impacto de los LLM en el desarrollo de software y el futuro laboral de los ingenieros.",
+            "tipo": "Podcast",
+            "tematica": "Tecnología",
+            "anfitrion": "Carlos Santamaría",
+            "episodio": 1,
+            "titulo": "Inteligencia Artificial: ¿Aliada o Enemiga?",
+            "duracion": 2700,
+            "id": "POD-101"
+        },
+        {
+            "descripcion": "Analizamos las pistas e hipótesis de uno de los casos fríos más enigmáticos de la década de los 80.",
+            "tipo": "Podcast",
+            "tematica": "True Crime / Misterio",
+            "anfitrion": "Elena Mendoza",
+            "episodio": 12,
+            "titulo": "El Misterio de la Habitación 104",
+            "duracion": 3450,
+            "id": "POD-102"
+        },
+        {
+            "descripcion": "Cinco hábitos respaldados por la neurociencia para optimizar tus primeras tres horas del día laboral.",
+            "tipo": "Podcast",
+            "tematica": "Crecimiento Personal",
+            "anfitrion": "Dr. Mario Alonso",
+            "episodio": 4,
+            "titulo": "Hackea tu Productividad Matutina",
+            "duracion": 1500,
+            "id": "POD-103"
+        },
+        {
+            "descripcion": "Karime y Jawy se sientan a hablar de las peores anécdotas de fiesta, relaciones tóxicas y momentos más alucines de la semana.",
+            "tipo": "Podcast",
+            "tematica": "Comedia / Entretenimiento",
+            "anfitrion": "Karime Pindter",
+            "episodio": 23,
+            "titulo": "Las Alucines: Crudas morales y red flags",
+            "duracion": 3600,
+            "id": "POD-104"
+        },
+        {
+            "descripcion": "El chismecito de la semana está que arde. Hoy traemos invitados especiales para hablar de las rupturas amorosas más polémicas.",
+            "tipo": "Podcast",
+            "tematica": "Entretenimiento / Chisme",
+            "anfitrion": "Un Tal Fredo",
+            "episodio": 45,
+            "titulo": "Un Tal Fredo: Hablemos de infidelidades",
+            "duracion": 4200,
+            "id": "POD-105"
+        },
+        {
+            "descripcion": "Un espacio para reflexionar sobre la autoexigencia, aprender a soltar y darnos cuenta de que, a pesar de todo, siempre podemos.",
+            "tipo": "Podcast",
+            "tematica": "Desarrollo Personal",
+            "anfitrion": "Tefi Russo",
+            "episodio": 10,
+            "titulo": "Vos Podés: Animarse a dar el primer paso",
+            "duracion": 2400,
+            "id": "POD-106"
+        }
+    ],
+    "catalogoProductos": [
+        {
+            "descripcion": "Acceso exclusivo a la transmisión en vivo, cámaras en 360 grados y sesión de preguntas y respuestas con los artistas invitados.",
+            "precio": 14.99,
+            "id": "PROD-001",
+            "nombre": "Pase de Backstage Virtual - Concierto Pop Anual"
+        },
+        {
+            "descripcion": "Descarga completa del último álbum remasterizado en calidad de estudio con comentarios en audio del director.",
+            "precio": 9.99,
+            "id": "PROD-002",
+            "nombre": "Álbum Digital Deluxe (Audio de Alta Fidelidad - FLAC)"
+        },
+        {
+            "descripcion": "Código canjeable por 30 días de reproducción sin publicidad y descargas ilimitadas en modo offline.",
+            "precio": 5.99,
+            "id": "PROD-003",
+            "nombre": "Suscripción Premium Mensual (Tarjeta de Regalo)"
+        }
+    ],
+    "usuarios": []
+}
